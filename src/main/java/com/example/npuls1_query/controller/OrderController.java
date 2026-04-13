@@ -16,6 +16,10 @@ public class OrderController {
     public OrderController(OrderService service) {
         this.service = service;
     }
+    @GetMapping("/n1")
+    public List<OrderDTO> n1() {
+        return service.getN1();
+    }
 
     @GetMapping("/dto")
     public List<OrderDTO> dto() {
